@@ -60,9 +60,6 @@ pip install pygame pyserial
 ```
 
 
-
-```
-
 ## Usage
 1. Connect your Arduino and note the COM port.
 2. Update the `SERIAL_PORT` variable in the Python script if it is not `COM4`.
@@ -73,13 +70,10 @@ pip install pygame pyserial
    python joystickv2_double.py  # Dual Joystick
    
 
-```
-
 ## Notes
 
 * **Inversion:** If the sprite moves opposite to your stick, invert the mapping in Python: `pos = SCREEN_SIZE - mapped_val`.
 * **Performance:** The scripts include a buffer-clearing loop to prevent lag caused by the high 5ms update rate of the Arduino.
 
-```
 
 
